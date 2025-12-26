@@ -35,7 +35,7 @@ pizza-order-app/
 ├── README.md # Project documentation
 
 
-##Purpose
+## Purpose
 
 - This project was developed for educational purposes to practice Python GUI programming, event handling, and basic file operations.
 
