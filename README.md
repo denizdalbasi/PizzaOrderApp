@@ -28,4 +28,17 @@ Orders are saved to a text file, and each order is automatically assigned a uniq
 ---
 
 ## Project Structure
+pizza-order-app/
+├── PizzaSiparisApp.py # Main application logic and GUI
+├── main.py # Application entry point
+├── siparisler.txt # Order records file
+├── README.md # Project documentation
+
+
+##Purpose
+
+- This project was developed for educational purposes to practice Python GUI programming, event handling, and basic file operations.
+
+
+
 
