@@ -1,0 +1,34 @@
+Order No: 1
+Name: kkkk hgggg
+Payment Type: Cash
+Pizza Type: Sucuk
+Size: Large
+Extras: Cheese, Mushroom, Onion, Olives, Corn, Pepper
+Drinks: Cola, Water
+--------------------------------------------------
+Order No: 2
+Name: fghj xsdcfvgbnhj
+Payment Type: Cash
+Pizza Type: Ranch Sauce
+Size: Small
+Extras: Cheese, Mushroom, Onion, Olives, Corn, Pepper
+Drinks: Cola, Ayran, Water
+--------------------------------------------------
+Order No: 3
+Name: swdtfygbuhnijm tcfvygbuhnijm
+Payment Type: Credit Card
+Pizza Type: Mushroom
+Size: Medium
+Extras: None
+Drinks: None
+--------------------------------------------------
+Order No: 4
+Name: sdfghjk dsfghjkml
+Payment Type: Mobile Payment
+Pizza Type: Vegetable
+Size: Slice
+Extras: Cheese, Olives, Pepper
+Drinks: Cola
+Card Number: *******5454
+Expiration Date: 1212
+--------------------------------------------------
